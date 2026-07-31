@@ -1,0 +1,280 @@
+body {
+
+    margin:0;
+
+    background:#111;
+
+    color:white;
+
+    font-family:Arial;
+
+}
+
+
+
+.menu {
+
+    position:absolute;
+
+    top:20px;
+
+    left:20px;
+
+}
+
+
+
+button {
+
+    padding:10px 20px;
+
+    margin:5px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}
+
+
+
+.hidden {
+
+    display:none !important;
+
+}
+
+
+
+.dropdown {
+
+    position:absolute;
+
+    top:70px;
+
+    left:20px;
+
+    background:white;
+
+    color:black;
+
+    padding:10px;
+
+}
+
+
+
+.city {
+
+    padding:8px;
+
+    cursor:pointer;
+
+}
+
+
+
+.city:hover {
+
+    background:gray;
+
+}
+
+
+
+
+
+.starArea {
+
+    position:fixed;
+
+    top:10px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+
+
+.star {
+
+    font-size:55px;
+
+}
+
+
+
+#starAmount {
+
+    font-size:35px;
+
+}
+
+
+
+
+
+
+#levelsScreen {
+
+    text-align:center;
+
+    padding-top:100px;
+
+}
+
+
+
+
+
+
+.levelButton {
+
+    margin:5px;
+
+}
+
+
+
+
+
+.blueCircle {
+
+    position:fixed;
+
+    right:30px;
+
+    bottom:30px;
+
+    width:90px;
+
+    height:90px;
+
+    background:blue;
+
+    border-radius:50%;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+
+    text-align:center;
+
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+.choiceBox {
+
+    position:fixed;
+
+    top:50%;
+
+    left:50%;
+
+
+    transform:translate(-50%,-50%);
+
+
+    width:450px;
+
+
+    height:200px;
+
+
+
+    background:black;
+
+
+
+    border:3px solid white;
+
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+
+    gap:80px;
+
+}
+
+
+
+
+
+.choiceCircle {
+
+
+    width:110px;
+
+
+    height:110px;
+
+
+
+    background:blue;
+
+
+
+    border-radius:50%;
+
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+
+    text-align:center;
+
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+.choiceCircle:hover {
+
+    transform:scale(1.1);
+
+}
+
+
+
+.selected {
+
+    border:5px solid white;
+
+}

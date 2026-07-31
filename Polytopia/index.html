@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Cities Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<div class="menu">
+    <button onclick="showCities()">Cities</button>
+    <button onclick="showLevels()">Levels</button>
+</div>
+
+
+<div id="citiesMenu" class="dropdown hidden"></div>
+
+
+
+
+<div class="starArea">
+
+    <div class="star">★</div>
+
+    <div id="starAmount">
+        0
+    </div>
+
+</div>
+
+
+
+
+
+<div id="mainScreen">
+
+    <h1>Welcome</h1>
+
+</div>
+
+
+
+
+
+
+
+<div id="levelsScreen" class="hidden">
+
+
+    <h1>Select City</h1>
+
+
+    <div id="cityList"></div>
+
+
+
+
+    <div id="levelList" class="hidden">
+
+
+        <h2>Select Level</h2>
+
+
+        <div id="levels"></div>
+
+
+    </div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div id="choiceBox" class="choiceBox hidden">
+
+
+    <div id="workshopButton" class="choiceCircle" onclick="chooseWorkshop()">
+
+        Workshop
+
+    </div>
+
+
+
+    <div id="starsButton" class="choiceCircle" onclick="chooseStars()">
+
+        Stars
+
+    </div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="blueCircle" onclick="endTurn()">
+
+    End Turn
+
+</div>
+
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
